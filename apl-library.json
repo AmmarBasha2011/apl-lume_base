@@ -1,0 +1,20 @@
+{
+  "name": "lume_base",
+  "package": "lume-base",
+  "version": "1.0.0",
+  "title": "مكتبة lume_base — مكتبة lume للغة APL للغة APL",
+  "description": "مكتبة lume للغة APL. كلمات عربية للغة APL تلف حزمة lume.",
+  "entry": "lume_base_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "lume-base"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lume_base"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lume_base"
+}
